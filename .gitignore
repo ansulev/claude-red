@@ -15,3 +15,4 @@ __pycache__/
 # Local harness + audit (ansulev fork)
 .claude/
 AUDIT/
+*.bak
